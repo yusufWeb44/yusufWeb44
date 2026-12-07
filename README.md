@@ -45,7 +45,7 @@ Java • C# • Python • React Native • SQL • UI/UX Design
 
 The following projects represent part of my development and production work through **AUBI**:
 
-#### 🟣 AUBI
+#### 🟢 AUBI
 
 **Personal Engineering Brand & Developer Platform**
 
@@ -53,7 +53,7 @@ The official digital platform and custom CMS portfolio of **AUBI**, showcasing Y
 
 🌐 [aubi.dev](https://aubi.dev)
 
-#### 🟢 VecMenu
+#### 🔴 VecMenu
 
 **Digital QR Menu & Hospitality Platform**
 
@@ -67,25 +67,25 @@ A production web platform enabling restaurants and hospitality businesses to cre
 
 An intelligent urban issue reporting and emergency coordination platform powered by computer vision filtering and spatiotemporal clustering (TÜBİTAK 2209-A).
 
+#### 🟡 Genetic Algorithm TSP Solver
+
+**Combinatorial Optimization & Metaheuristics in Java**
+
+A Java implementation of a Genetic Algorithm for solving the Traveling Salesman Problem (TSP), featuring crossover, mutation, and local optimization techniques.
+
 #### 🟠 e4tiq
 
 **Multi-Dashboard Educational Platform**
 
 A full-scale learning management system featuring dedicated admin, teacher, and student portals with trilingual CMS-driven content.
 
-#### 🔴 AnimePlus
+#### 🟣 AnimePlus
 
 **Full-Stack Catalog & Watchlist Web App**
 
 A feature-rich media discovery and personal tracking application built with Node.js, Express, Sequelize, MySQL, and Google OAuth.
 
 🌐 [anime-plus-8y7s.onrender.com](https://anime-plus-8y7s.onrender.com/)
-
-#### 🟡 Genetic Algorithm TSP Solver
-
-**Combinatorial Optimization & Metaheuristics in Java**
-
-A Java implementation of a Genetic Algorithm for solving the Traveling Salesman Problem (TSP), featuring crossover, mutation, and local optimization techniques.
 
 ### 🔗 Connect
 
