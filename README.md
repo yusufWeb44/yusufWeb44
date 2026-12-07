@@ -87,4 +87,8 @@ A feature-rich media discovery and personal tracking application built with Node
 
 A Java implementation of a Genetic Algorithm for solving the Traveling Salesman Problem (TSP), featuring crossover, mutation, and local optimization techniques.
 
-💻 [github.com/yusufWeb44/genetic-algorithm-tsp-java](https://github.com/yusufWeb44/genetic-algorithm-tsp-java)
+### 🔗 Connect
+
+- **Website:** [aubi.dev](https://aubi.dev)
+- **LinkedIn:** [Yousef Ayoubi](https://www.linkedin.com/in/yousef-ayoubi-2a29a93b6/)
+- **GitHub:** [@yusufWeb44](https://github.com/yusufWeb44)
